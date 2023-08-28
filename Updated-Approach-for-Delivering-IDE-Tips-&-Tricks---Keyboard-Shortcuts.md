@@ -52,8 +52,8 @@ Either I (Sam) or instructors can begin lecture each Monday with a reminder/over
 |  command | IDE-specific? | Mac  | Windows  |
 |---|---|---|---|
 |  cycle through previously executed code in reverse chronological order | RStudio console, terminal | up/down arrow keys | up/down arrow keys |
-|  move cursor to beginning of line  |  no |  `command`+ right arrow | `Alt`+ right arrow |
-|  move cursor to end of line  |  no  |  `command` + left arrow |  `Alt` + left arrow |
+|  move cursor to beginning of line  |  Terminal/git bash |  `fn`+ `shift` + left arrow | `control`+ `A` |
+|  move cursor to end of line  |  Terminal/git bash  |  `fn` + `shift` + right arrow |  `control` + `E` |
 |  move cursor one word at a time  |  no  | `option` + left/right arrow |  `control` + left/right arrow |
 
 ## Week 5 (EDS 217 - Python for Environmental Science) [flyer for [Mac](https://docs.google.com/document/d/1ItOEx0ciI5TX7LXrpb_WVRnhsneG62X8eHvCqp5XcYU/edit?usp=sharing) & [PC](https://docs.google.com/document/d/1a_F2pOCd0gaaLwmWyMVCwnsggXk2gjz_0WTNCGJvmWs/edit?usp=sharing) + [note](https://docs.google.com/document/d/1r1Dyh0FIXzRox120uLS7-217d6Q8K_OJW9M7NrZcMQo/edit?usp=sharing)]
