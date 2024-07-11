@@ -12,7 +12,7 @@ Either I (Sam) or instructors can begin lecture each Monday with a reminder/over
 
 # Proposed Summer Schedule of Shortcuts
 
-## Week 1 (EDS 212 - Essential Math) [flyer for [Mac](https://docs.google.com/document/d/153b6IvjByg58AJDI6lreGBQNlaNi3FAlInJ_k8MCoOk/edit?usp=sharing) & [PC](https://docs.google.com/document/d/17OwCBu2I7IRNB-cwYhCa5vMW5jb2zydPEAV2P8ni4Bs/edit?usp=sharing)]
+## Week 1 (EDS 212 - Essential Math) [flyer for [Mac](https://docs.google.com/document/d/153b6IvjByg58AJDI6lreGBQNlaNi3FAlInJ_k8MCoOk/edit?usp=sharing) & [Windows](https://docs.google.com/document/d/17OwCBu2I7IRNB-cwYhCa5vMW5jb2zydPEAV2P8ni4Bs/edit?usp=sharing)]
 *Review of essential math, intro to R / RStudio / RMarkdown*
 
 **The Basics (shortcuts I use *all* the time)**
@@ -27,7 +27,7 @@ Either I (Sam) or instructors can begin lecture each Monday with a reminder/over
 |  save |  no  | `command` + `S`  |  `control` + `S` |
 |  run code | RStudio | `command` + `return` | `control` + `return` |
 
-## Week 2 (EDS 221 - Scientific Programming Essentials (R)) [flyer for [Mac](https://docs.google.com/document/d/1QiywO203xFu_9sKKAo6pfTmm_xhCMziEBOddCKy6qNE/edit?usp=sharing) & [PC](https://docs.google.com/document/d/1FYHzh_uS01QpnJJZV9qSLX8oUNfzWZit5E0OgOqnXlM/edit?usp=sharing)] 
+## Week 2 (EDS 221 - Scientific Programming Essentials (R)) [flyer for [Mac](https://docs.google.com/document/d/1QiywO203xFu_9sKKAo6pfTmm_xhCMziEBOddCKy6qNE/edit?usp=sharing) & [Windows](https://docs.google.com/document/d/1FYHzh_uS01QpnJJZV9qSLX8oUNfzWZit5E0OgOqnXlM/edit?usp=sharing)] 
 *Key programming skills in R including data wrangling & viz, writing functions & for loops, algorithm development, documentation, testing and debugging, using git/GitHub* 
 
 |  command | IDE-specific? | Mac  | Windows  |
@@ -37,7 +37,7 @@ Either I (Sam) or instructors can begin lecture each Monday with a reminder/over
 |  insert code chunk  |  RStudio  |  `command` + `option` + `I` |  `control` + `Alt` + `I` |
 |  return to root directory of an Rproject |  RStudio  | click on the R cube icon in the top right corner of RStudio’s Files pane  |  click on the R cube icon in the top right corner of RStudio’s Files pane |
 
-## Week 3 (EDS 221 - Scientific Programming Essentials (R)) [flyer for [Mac](https://docs.google.com/document/d/1rNto2bocG45Oiz2z0BTp2B9tWypteAZ0UnuXua4Kjkk/edit?usp=sharing) & [PC](https://docs.google.com/document/d/1k-l6NrY-VJSvuWQSxR-sseRdjCwAZaMJ5k3scdxkUa8/edit?usp=sharing)] 
+## Week 3 (EDS 221 - Scientific Programming Essentials (R)) [flyer for [Mac](https://docs.google.com/document/d/1rNto2bocG45Oiz2z0BTp2B9tWypteAZ0UnuXua4Kjkk/edit?usp=sharing) & [Windows](https://docs.google.com/document/d/1k-l6NrY-VJSvuWQSxR-sseRdjCwAZaMJ5k3scdxkUa8/edit?usp=sharing)] 
 *Key programming skills in R including data wrangling & viz, writing functions & for loops, algorithm development, documentation, testing and debugging, using git/GitHub* 
 
 |  command | IDE-specific? | Mac  | Windows  |
@@ -46,7 +46,7 @@ Either I (Sam) or instructors can begin lecture each Monday with a reminder/over
 |  select character-by-character | no  | `shift` + arrow key | `shift` + arrow key  |
 |  fix indentation of selected code | RStudio  |  `command` + `I` |  `control` + `I` |
 
-## Week 4 (EDS 214 - Analytical Workflows & Scientific Reproducibility) [flyer for [Mac](https://docs.google.com/document/d/1NIKl7MWKITkb7EfeLQbvm6iaaqlQL5vrMr1A_65An2s/edit?usp=sharing) & [PC](https://docs.google.com/document/d/1ngrtmY30dSAD8H1D9hw68-q5tc9ixyjt9jA8cpO0lhk/edit?usp=sharing)]
+## Week 4 (EDS 214 - Analytical Workflows & Scientific Reproducibility) [flyer for [Mac](https://docs.google.com/document/d/1NIKl7MWKITkb7EfeLQbvm6iaaqlQL5vrMr1A_65An2s/edit?usp=sharing) & [Windows](https://docs.google.com/document/d/1ngrtmY30dSAD8H1D9hw68-q5tc9ixyjt9jA8cpO0lhk/edit?usp=sharing)]
 *Introduction to workflows (code, documents, data) for reproducible analyses)*
 
 |  command | IDE-specific? | Mac  | Windows  |
@@ -56,7 +56,7 @@ Either I (Sam) or instructors can begin lecture each Monday with a reminder/over
 |  move cursor to end of line  |  Terminal/git bash  |  `fn` + `shift` + right arrow |  `control` + `E` |
 |  move cursor one word at a time  |  no  | `option` + left/right arrow |  `control` + left/right arrow |
 
-## Week 5 (EDS 217 - Python for Environmental Science) [flyer for [Mac](https://docs.google.com/document/d/1ItOEx0ciI5TX7LXrpb_WVRnhsneG62X8eHvCqp5XcYU/edit?usp=sharing) & [PC](https://docs.google.com/document/d/1a_F2pOCd0gaaLwmWyMVCwnsggXk2gjz_0WTNCGJvmWs/edit?usp=sharing) + [note](https://docs.google.com/document/d/1r1Dyh0FIXzRox120uLS7-217d6Q8K_OJW9M7NrZcMQo/edit?usp=sharing)]
+## Week 5 (EDS 217 - Python for Environmental Science) [flyer for [Mac](https://docs.google.com/document/d/1ItOEx0ciI5TX7LXrpb_WVRnhsneG62X8eHvCqp5XcYU/edit?usp=sharing) & [Windows](https://docs.google.com/document/d/1a_F2pOCd0gaaLwmWyMVCwnsggXk2gjz_0WTNCGJvmWs/edit?usp=sharing) + [note](https://docs.google.com/document/d/1r1Dyh0FIXzRox120uLS7-217d6Q8K_OJW9M7NrZcMQo/edit?usp=sharing)]
 *Fundamentals of Python programming*
 
 **Jupyter Notebook Shortcuts (part 1 - executing cells, deleting cells, adding cells)**
@@ -72,7 +72,7 @@ Either I (Sam) or instructors can begin lecture each Monday with a reminder/over
 |  add cell above current cell (when in *command* mode) |  Jupyter Notebook  |`A`  |  `A` |
 |  add cell below current cell (when in *command* mode) |  Jupyter Notebook | `B`  |  `B` |
 
-## Week 6 (EDS 217 - Python for Environmental Science) [flyer for [Mac](https://docs.google.com/document/d/1JYiaLscM5ef7aNuR9Xz03ZjHkCfLHlg250RIh-3eqmY/edit?usp=sharing) & [PC](https://docs.google.com/document/d/1tV5R0cZfeCZVlYWsa91DX-dpFDms2Vvdh8aus9bAm3s/edit?usp=sharing) + [note](https://docs.google.com/document/d/1Fdgh1MkvV7_RM4-GUuC_b4tlGvH-3mHvF_graYwfS_Y/edit?usp=sharing)]
+## Week 6 (EDS 217 - Python for Environmental Science) [flyer for [Mac](https://docs.google.com/document/d/1JYiaLscM5ef7aNuR9Xz03ZjHkCfLHlg250RIh-3eqmY/edit?usp=sharing) & [Windows](https://docs.google.com/document/d/1tV5R0cZfeCZVlYWsa91DX-dpFDms2Vvdh8aus9bAm3s/edit?usp=sharing) + [note](https://docs.google.com/document/d/1Fdgh1MkvV7_RM4-GUuC_b4tlGvH-3mHvF_graYwfS_Y/edit?usp=sharing)]
 *Fundamentals of Python programming*
 
 **Jupyter Notebook Shortcuts (part 2 - changing cell modes)**
